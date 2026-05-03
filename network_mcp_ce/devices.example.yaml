@@ -1,0 +1,12 @@
+# Copy to devices.yaml beside your MCP working directory or set NETWORK_DEVICES_PATH.
+---
+devices:
+  - id: lab-edge-01
+    hostname: lab-edge-01.example.com
+    mgmt_ip: 192.0.2.10
+    device_type: cisco_ios
+
+  - id: lab-nexus-01
+    hostname: nx-01.example.com
+    mgmt_ip: 192.0.2.11
+    device_type: cisco_nxos

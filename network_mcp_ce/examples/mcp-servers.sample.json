@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "network-mcp-ce": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/ABSOLUTE/PATH/TO/coding/AI-NEA/network_mcp_ce",
+        "network-mcp-ce-server"
+      ],
+      "env": {
+        "NETWORK_USER": "netops",
+        "NETWORK_PASSWORD": "",
+        "NETWORK_DEVICES_PATH": "/ABSOLUTE/PATH/TO/coding/AI-NEA/network_mcp_ce/devices.yaml",
+        "NETWORK_MCP_CONFIG_PATH": "/ABSOLUTE/PATH/TO/coding/AI-NEA/network_mcp_ce/network_mcp_ce_config.yaml"
+      }
+    }
+  }
+}

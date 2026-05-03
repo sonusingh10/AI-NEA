@@ -1,0 +1,19 @@
+---
+# Copy to network_mcp_ce_config.yaml or set NETWORK_MCP_CONFIG_PATH
+# Model choice (ChatGPT vs Claude vs …) is configured in your MCP client—not in this file.
+dry_run_requires_confirm: true
+audit_log_path: ".network_mcp_ce_audit.jsonl"
+
+# Extra targets permitted for diagnostics (beyond inventory hostname/mgmt_ip)
+diag_allowed_ips: []
+diag_allowed_cidrs:
+  # - "10.0.0.0/8"
+
+diag_max_ping_count: 5
+diag_ping_timeout_seconds: 8
+diag_traceroute_max_hops: 20
+diag_traceroute_timeout_seconds: 60
+diag_http_timeout_seconds: 15
+diag_http_max_body_bytes: 262144
+
+draft_ttl_seconds: 3600
