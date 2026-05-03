@@ -50,6 +50,20 @@ Full tool list, MCP client wiring, ChatGPT routing, and voice extras: **[`networ
 - Do **not** commit `.env`, SSH keys, or production inventory with real passwords.
 - Prefer **ssh-agent** or a secrets manager for operator credentials.
 
+## First-time publish to GitHub
+
+If the remote repository does not exist yet:
+
+1. Open [github.com/new](https://github.com/new) (logged in as **sonusingh10**).
+2. Repository name: **`AI-NEA`** · Public or Private · **Do not** add README / .gitignore / license (this repo already has them).
+3. From your Mac, in this folder:
+
+   ```bash
+   cd /path/to/AI-NEA
+   git remote add origin git@github.com:sonusingh10/AI-NEA.git   # skip if origin exists
+   git push -u origin main
+   ```
+
 ## Author
 
 **Sonu Singh** — [github.com/sonusingh10](https://github.com/sonusingh10)
